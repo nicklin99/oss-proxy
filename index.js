@@ -1,7 +1,10 @@
+require('dotenv').config();
+
 console.log('OSS_ENDPOINT:', process.env.OSS_ENDPOINT);
 
 const express = require('express');
 const OSS = require('ali-oss');
+
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -42,8 +45,6 @@ app.get('/*', async (req, res) => {
     if (result.res.headers['last-modified']) {
       res.setHeader('Last-Modified', result.res.headers['last-modified']);
     }
-    
-    res.setHeader('Cache-Control', 'public, max-age=31536000');
     
     result.stream.pipe(res);
     
