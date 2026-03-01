@@ -1,6 +1,8 @@
 ## 部署 largest bucket
 
-docker pull registry-vpc.cn-hangzhou.aliyuncs.com/nicklin99/oss-proxy
+http://localhost:3000/account/bg.png
+
+docker pull registry.cn-hangzhou.aliyuncs.com/nicklin99/oss-proxy
 docker rm -f oss-proxy-largest
 docker run --name oss-proxy-largest \
  -e OSS_ENDPOINT=oss-cn-hangzhou-internal.aliyuncs.com \

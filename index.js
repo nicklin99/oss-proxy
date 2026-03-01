@@ -2,6 +2,8 @@ require('dotenv').config();
 const express = require('express');
 const OSS = require('ali-oss');
 
+console.log('OSS_ENDPOINT:', process.env.OSS_ENDPOINT);
+
 const app = express();
 const PORT = process.env.PORT || 3000;
 
