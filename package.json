@@ -1,0 +1,21 @@
+{
+  "name": "oss-proxy",
+  "version": "1.0.0",
+  "description": "OSS 私有 bucket 代理服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "oss",
+    "proxy",
+    "aliyun"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ali-oss": "^6.18.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2"
+  }
+}
